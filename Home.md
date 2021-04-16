@@ -5,4 +5,4 @@
 
 * Instalacion:
 
-*[git revisa](https://git-scm.com/)
+* [git revisa](https://git-scm.com/)
